@@ -172,7 +172,7 @@ Last-Mile-Delivery-SQL/
 │   ├── drivers.csv
 │   └── vehicles.csv
 │
-├── sql/
+├── sql_queries/
 │   ├── 01_database_and_table_creation.sql
 │   ├── 02_data_validation.sql
 │   ├── 03_basic_sql_analysis.sql
@@ -182,7 +182,7 @@ Last-Mile-Delivery-SQL/
 │   ├── 07_driver_vehicle_analysis.sql
 │   └── 08_delivery_problem_analysis.sql
 │
-└── visuals/
+└── ERD_for_database/
     └── ERD_for_Database_screenshots/
 ```
 
