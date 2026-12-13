@@ -1,6 +1,6 @@
 # Last_mile_delivery_SQL
 
-# Last-Mile Delivery Operations Analytics
+# Last-Mile Delivery Operations 
 
 ## Project Overview
 
