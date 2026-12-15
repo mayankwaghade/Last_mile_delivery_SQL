@@ -114,6 +114,33 @@ Performed initial analysis using:
 - Delivery problem percentages across zones.
 - Identification of orders with multiple records and at least one successful delivery.
 
+  ## Key Findings
+
+The SQL analysis of QuickRoute Logistics provided the following insights:
+
+| Metric | Result |
+|---|---:|
+| Total Orders | 3,000 |
+| Total Order Value | 7,522,414.78 |
+| Repeat Customers | 397 |
+| Delivered Delivery Records | 73.7% |
+| Failed Delivery Records | 295 |
+| Orders Without Delivery Records | 925 |
+| Average Driver Rating | 3.05 / 5 |
+
+### Business Insights
+
+1. **Order Activity:** The dataset contains 3,000 orders, providing a basis for analyzing delivery demand and order value.
+
+2. **Customer Behaviour:** 397 repeat customers were identified, indicating repeat purchasing activity.
+
+3. **Delivery Performance:** 73.7% of delivery records were marked as Delivered. Failed, pending and rescheduled records require further operational analysis.
+
+4. **Delivery Tracking:** 925 orders had no matching delivery record. This should be investigated as a possible tracking or data completeness issue.
+
+5. **Driver Performance:** The average driver rating was 3.05 out of 5. Driver ratings should be evaluated alongside workload and delivery outcomes.
+
+
 ## SQL Concepts Demonstrated
 
 - Database creation and table design
