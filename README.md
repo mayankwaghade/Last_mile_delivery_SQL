@@ -161,18 +161,10 @@ The analysis is intended to support recommendations in the following areas:
 ## Project Structure
 
 ```text
-Last-Mile-Delivery-SQL/
+Last_mile_delivery_SQL/
 │
-├── README.md
-│
-├── dataset/
-│   ├── customers.csv
-│   ├── orders.csv
-│   ├── deliveries.csv
-│   ├── drivers.csv
-│   └── vehicles.csv
-│
-├── sql_queries/
+├── Documentation/
+├── sql/
 │   ├── 01_database_and_table_creation.sql
 │   ├── 02_data_validation.sql
 │   ├── 03_basic_sql_analysis.sql
@@ -182,8 +174,13 @@ Last-Mile-Delivery-SQL/
 │   ├── 07_driver_vehicle_analysis.sql
 │   └── 08_delivery_problem_analysis.sql
 │
-└── ERD_for_database/
-    └── ERD_for_Database_screenshots/
+├── ERD.png
+├── README.md
+├── customers.csv
+├── deliveries.csv
+├── drivers.csv
+├── orders.csv
+└── vehicles.csv
 ```
 
 ## Learning Outcomes
